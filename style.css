@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+}
+
+header {
+    border: 1px, solid, rgba(0,0,0,0.8);
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px;
+    width: 50%;
+    background: linear-gradient(90deg,#DC143C, #F08080);
+    
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: white;
+}
+
+header p {
+    text-align: center;
+    color: white;
+}
+
+main {
+    border: 1px, solid, rgba(0,0,0,0.8);
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px;
+    width: 50%;
+    background: linear-gradient(90deg,#DC143C, #F08080); 
+}
+main section h2{
+    text-align: center;
+    color: white;
+}
+main section p{
+    margin-top: 10px;
+    text-align: center;
+    color: white;
+}
+
+main form {
+    display: grid;
+    margin-top: 10px;
+}
+
+main form label{
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: bold;   
+    color: white;
+}
+
+main form input{
+    margin-bottom: 10px;
+    width: 50%;
+    border-radius: 5px;
+    height: 50px;
+    font-size: 30px;
+    justify-self: center;
+    text-align: center;
+}
+
+main section button{
+    
+    width: 50%;
+    font-size: 20px;
+    border-radius: 5px;
+    justify-self: center;
+    padding: 10px;
+    display: grid;
+}
+
+aside {
+    border: 1px, solid, rgba(0,0,0,0.8);
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px;
+    width: 50%;
+    background: linear-gradient(90deg,#DC143C, #F08080); 
+}
+
+aside div h2{
+    text-align: center;
+    color: white;
+}
+
+aside div p{
+    margin-top: 10px;
+    text-align: justify;
+    color: white;
+    font-size: 20px;
+}
